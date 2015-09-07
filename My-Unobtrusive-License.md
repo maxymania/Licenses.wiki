@@ -21,10 +21,11 @@ Version 2:
  * 
  * Terms of use:
  * Vertabim Copies of this Software may be redistributed and/or used for any
- * reason without prior written permission. Changes, that keep the Copyright
+ * reason without prior written permission. Changes, that keep the above Copyright
  * notice and this terms intact, are allowed without prior written permission.
  * This includes the redistribution of those Changes - as patch or as a whole
  * copy with those Changes applied - and the use of the software with changes.
+ * Sublicensing of this software is also permitted.
  * DISCLAIMER: THE WORKS ARE WITHOUT WARRANTY.
  */
 ```
