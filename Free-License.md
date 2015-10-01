@@ -6,7 +6,7 @@ This software is freely redistributable!
 As long as you retain this notice and the copyright notice(s) unchanged you are
 authorized to make changes. When you make changes, you are authorized to append
 your own Copyright to the Copyright notices.
-DISCLAIMER: THIS STUFF IS WITHOUT WARRANTY.
+DISCLAIMER: THIS SOFTWARE IS WITHOUT WARRANTY.
 ```
 
 C-comment-Version:
@@ -18,6 +18,6 @@ C-comment-Version:
  * As long as you retain this notice and the copyright notice(s) unchanged you are
  * authorized to make changes. When you make changes, you are authorized to append
  * your own Copyright to the Copyright notices.
- * DISCLAIMER: THIS STUFF IS WITHOUT WARRANTY.
+ * DISCLAIMER: THIS SOFTWARE IS WITHOUT WARRANTY.
  */
 ```
