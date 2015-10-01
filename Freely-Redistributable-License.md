@@ -10,7 +10,7 @@ DISCLAIMER: THIS SOFTWARE IS WITHOUT WARRANTY.
 ```
 
 C-comment-Version:
-```
+```c
 /*
  * Copyright (C) <Year> <Author>
  * 
