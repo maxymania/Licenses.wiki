@@ -1,3 +1,4 @@
+This license is partially derived from the zlib license.
 ```
 Copyright (c) <year> <copyright holders>
 
